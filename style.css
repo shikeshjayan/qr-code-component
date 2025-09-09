@@ -1,0 +1,66 @@
+/* Universel Selection */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(212, 45%, 89%);
+  font-family: "Outfit", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: white;
+  padding: 24px 16px;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(44, 51, 73, 0.10);
+  max-width: 350px;
+}
+/* Image Styling */
+.card img {
+  max-width: 100%;
+  display: block;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+/* h1 tag Styling */
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: hsl(218, 44%, 22%);
+  margin-bottom: 12px;
+}
+/* Paragraph Styling */
+.card-text {
+  font-size: 15px;
+  font-weight: 400;
+  color: hsl(216, 15%, 48%);
+  line-height: 1.6;
+  margin-top: 10px;
+}
+/* h1 & p tags Align Center */
+.card-title,
+.card-text {
+    text-align: center;
+}
+
+.attribution {
+    margin: 30px;
+}
+
+/* Resposive for mobile */
+@media (max-width: 375px) {
+    .card {
+        min-width: 90vw;
+        padding: 16px 8px;
+    }
+    .card-title {
+        font-size: 18px;
+    }
+}
